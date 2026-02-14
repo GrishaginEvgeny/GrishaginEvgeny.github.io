@@ -1,0 +1,137 @@
+body {
+    font-family: "Pangolin", cursive;
+    font-weight: 400;
+    font-style: normal;
+    background: url(https://abrakadabra.fun/uploads/posts/2022-01/1641154576_2-abrakadabra-fun-p-fon-beskonechnie-serdechki-2.png) center center;
+    background-size: 100%;
+    height: 100vh;
+    -webkit-animation: moveBackground 120s linear infinite;
+    animation: moveBackground 120s linear infinite;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    margin:0;
+    padding:0;
+}
+
+.glass-button {
+    z-index: 9999;
+    position: relative;
+    padding: 1.2rem 2.5rem;
+    font-weight: 600;
+    color: #000;
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.15);
+    min-width: 100%;
+    max-width: 100%;
+}
+.glass-button span {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.glass-container {
+    position: absolute;
+    inset: 0;
+    border-radius: 16px;
+    height: 100%;
+    width: 100%;
+}
+
+.glass-effect-backdrop {
+    border-radius: 16px;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    -webkit-backdrop-filter: blur(0.5px);
+    backdrop-filter: blur(0.5px);
+}
+
+@-webkit-keyframes moveBackground {
+  from {
+    background-position: 0% 0%;
+  }
+  to {
+    background-position: 0% -1000%;
+  }
+}
+
+@keyframes moveBackground {
+  from {
+    background-position: 0% 0%;
+  }
+  to {
+    background-position: 0% -1000%;
+  }
+}
+
+.mybtn {
+    width: 100px;
+    z-index: 9999999;
+    border: 3px solid rgba(255, 182, 193, 0.7);
+    background-color: rgba(255, 182, 193, 0.5);
+    border-radius: 16px;
+    transition: 0.3s ease;
+}
+
+.mybtn h1 {
+    margin: 0;
+}
+
+.mybtn:hover {
+    z-index: 9999999;
+    background-color: rgba(255, 255, 255, 0.5);
+    box-shadow: 0 0 20px rgba(255, 105, 180, 0.9);
+    animation: ecgBeat 1.2s infinite;
+    cursor: pointer;
+}
+
+@keyframes ecgBeat {
+    0%   { transform: scale(1); }
+    15%  { transform: scale(1.12); }
+    25%  { transform: scale(1); }
+    40%  { transform: scale(1.15); }
+    55%  { transform: scale(1); }
+    100% { transform: scale(1); }
+}
+
+h1 span:nth-child(6n+1) { color: #DC143C; }
+h1 span:nth-child(6n+2) { color: #FF4500; }
+h1 span:nth-child(6n+3) { color: #FFD700; }
+h1 span:nth-child(6n+4) { color: #38b000; }
+h1 span:nth-child(6n+5) { color: #4361ee; }
+h1 span:nth-child(6n+6) { color: #b5179e; }
+
+/*.mybtn h1 span:nth-child(6n+1) { color: #4361ee; }*/
+/*.mybtn h1 span:nth-child(6n+2) { color: #38b000; }*/
+/*.mybtn h1 span:nth-child(6n+3) { color: #b5179e; }*/
+
+#gif {
+    height: 300px;
+    background: url('https://media1.tenor.com/m/z2l6BBCFgTYAAAAd/cute-cats-memes.gif')  center center no-repeat;
+    background-size: contain;
+}
+
+#lovegif {
+    height: 500px;
+    background: url('https://media1.tenor.com/m/n42Zg6mQREoAAAAC/cat-kiss.gif')  center center no-repeat;
+    background-size: contain;
+}
+
+#buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
